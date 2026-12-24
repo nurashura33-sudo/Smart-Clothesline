@@ -1,2 +1,3 @@
-# Smart-Clothesline
+# Smart-Clothsync
+
 Smart Clothesline Automation FYP
